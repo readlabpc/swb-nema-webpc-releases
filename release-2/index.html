@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c27">
+  <title>Eleni P. – Save Wooden Boats</title>
+  <link rel="icon" href="assets/ui/logo.png">
+  <!-- self-hosted fonts (SIL OFL, see vendor/fonts/OFL-*.txt) -->
+  <link rel="preload" href="vendor/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="vendor/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="view" tabindex="0"></canvas>
+
+  <!-- In-scene heads-up display -->
+  <div id="hud" hidden>
+    <div id="crosshair"></div>
+    <div id="hint"></div>
+    <div id="objective" class="hud-card" hidden aria-live="polite">
+      <p class="eyebrow" data-role="step"></p>
+      <p class="objective-title" data-role="title"></p>
+      <p class="objective-detail" data-role="detail"></p>
+    </div>
+    <div id="status" aria-live="polite"></div>
+    <div id="gauge" hidden></div>
+    <div id="keys" hidden></div>
+    <button id="menu-btn" type="button" title="Esc / M" aria-label="Menu">
+      <svg class="icon" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M -32 -16 H 32 M -32 0 H 32 M -32 16 H 32"/></svg>
+      <span data-i18n="hud.menu"></span>
+    </button>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <div id="fade"></div>
+
+  <!-- Loading screen -->
+  <div id="loading" class="overlay">
+    <div class="loading-box">
+      <p class="eyebrow" data-i18n="menu.eyebrow"></p>
+      <p class="loading-title" data-i18n="menu.title"></p>
+      <div class="bar"><div id="loading-bar"></div></div>
+      <div id="loading-text" data-i18n="loading"></div>
+    </div>
+    <div class="brand-strip">
+      <span class="brand-note" data-i18n="brand.note"></span>
+      <span class="brand-logos">
+        <img src="assets/ui/swb_logo.png" alt="Save Wooden Boats">
+        <img src="assets/ui/readlab_logo_trim_t.png" alt="ReadLab – Research Innovation and Development Lab">
+        <img src="assets/ui/espa_logo_without_apple_t.png" alt="ΕΣΠΑ 2014–2020">
+      </span>
+    </div>
+  </div>
+
+  <!-- Menus -->
+  <div id="menu" class="overlay" hidden>
+    <header class="menu-top">
+      <span class="brand-mark">
+        <img src="assets/ui/swb_logo.png" alt="">
+        <span class="brand" data-i18n="app.title"></span>
+      </span>
+      <div class="lang-switch" role="group" aria-label="Language / Γλώσσα">
+        <button type="button" data-lang="el" lang="el" aria-label="Ελληνικά">EL</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
+    </header>
+
+    <div class="panel">
+      <section data-page="main">
+        <p class="eyebrow" data-i18n="menu.eyebrow"></p>
+        <h1 class="display" data-i18n="menu.title"></h1>
+        <p class="tagline" data-i18n="menu.tagline"></p>
+        <span class="rule" aria-hidden="true"></span>
+        <nav class="choices">
+          <button class="choice" type="button" data-action="tour">
+            <span class="choice-num" aria-hidden="true">I</span>
+            <span class="choice-text">
+              <span class="choice-label" data-i18n="menu.tour"></span>
+              <span class="choice-desc" data-i18n="menu.tour.desc"></span>
+            </span>
+            <svg class="icon arrow" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M -30 0 H 30 M 16 -14 L 30 0 L 16 14"/></svg>
+          </button>
+          <button class="choice" type="button" data-action="sailing">
+            <span class="choice-num" aria-hidden="true">II</span>
+            <span class="choice-text">
+              <span class="choice-label" data-i18n="menu.sailing"></span>
+              <span class="choice-desc" data-i18n="menu.sailing.desc"></span>
+            </span>
+            <svg class="icon arrow" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M -30 0 H 30 M 16 -14 L 30 0 L 16 14"/></svg>
+          </button>
+        </nav>
+        <div class="quiet-links">
+          <button class="link" type="button" data-goto="instructions" data-i18n="menu.instructions"></button>
+          <button class="link" type="button" data-goto="settings" data-i18n="menu.settings"></button>
+          <button class="link" type="button" data-goto="credits" data-i18n="menu.credits"></button>
+        </div>
+      </section>
+
+      <section data-page="pause" hidden>
+        <p class="eyebrow" data-i18n="menu.paused"></p>
+        <h2 class="page-title" data-i18n="menu.title"></h2>
+        <span class="rule" aria-hidden="true"></span>
+        <button class="btn btn-primary" type="button" data-action="resume" data-i18n="menu.resume"></button>
+        <div class="stack">
+          <button class="btn" type="button" data-action="main" data-i18n="menu.main"></button>
+          <button class="btn" type="button" data-action="reset" data-i18n="menu.reset"></button>
+        </div>
+        <div class="quiet-links">
+          <button class="link" type="button" data-goto="instructions" data-i18n="menu.instructions"></button>
+          <button class="link" type="button" data-goto="settings" data-i18n="menu.settings"></button>
+        </div>
+      </section>
+
+      <section data-page="instructions" hidden>
+        <p class="eyebrow" data-i18n="app.title"></p>
+        <h2 class="page-title" data-i18n="menu.instructions"></h2>
+        <span class="rule" aria-hidden="true"></span>
+        <h3 data-i18n="instructions.tour.title"></h3>
+        <ul class="prose-list" data-i18n-list="instructions.tour.body"></ul>
+        <h3 data-i18n="instructions.sailing.title"></h3>
+        <ul class="prose-list" data-i18n-list="instructions.sailing.body"></ul>
+        <button class="link back" type="button" data-back><span aria-hidden="true">←</span> <span data-i18n="menu.back"></span></button>
+      </section>
+
+      <section data-page="settings" hidden>
+        <p class="eyebrow" data-i18n="app.title"></p>
+        <h2 class="page-title" data-i18n="menu.settings"></h2>
+        <span class="rule" aria-hidden="true"></span>
+        <label class="field">
+          <span data-i18n="settings.language"></span>
+          <select id="opt-lang">
+            <option value="el">Ελληνικά</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <label class="field">
+          <span data-i18n="settings.volume"></span>
+          <input id="opt-volume" type="range" min="0" max="1" step="0.01" value="0.8">
+        </label>
+        <label class="field">
+          <span data-i18n="settings.sensitivity"></span>
+          <input id="opt-sens" type="range" min="0.3" max="2.5" step="0.05" value="1">
+        </label>
+        <label class="field">
+          <span data-i18n="settings.quality"></span>
+          <select id="opt-quality">
+            <option value="low" data-i18n="quality.low"></option>
+            <option value="medium" data-i18n="quality.medium"></option>
+            <option value="high" data-i18n="quality.high"></option>
+          </select>
+        </label>
+        <button class="link back" type="button" data-back><span aria-hidden="true">←</span> <span data-i18n="menu.back"></span></button>
+      </section>
+
+      <section data-page="credits" hidden>
+        <p class="eyebrow" data-i18n="app.title"></p>
+        <h2 class="page-title" data-i18n="credits.title"></h2>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="prose" data-i18n="credits.body"></p>
+        <h3 data-i18n="credits.madeBy"></h3>
+        <div class="logos">
+          <img src="assets/ui/readlab_logo_trim_t.png" alt="ReadLab – Research Innovation and Development Lab">
+        </div>
+        <p class="prose" data-i18n="credits.readlab"></p>
+        <h3 data-i18n="credits.partners"></h3>
+        <div class="logos">
+          <img src="assets/ui/swb_logo.png" alt="Save Wooden Boats">
+          <img src="assets/ui/readlab_logo_t.png" alt="ReadLab">
+          <img src="assets/ui/tmima_dasologias_logo_t.png" alt="">
+          <img src="assets/ui/politistica_logo_t.png" alt="">
+          <img src="assets/ui/TPT_logo_t.png" alt="">
+        </div>
+        <h3 data-i18n="credits.funding"></h3>
+        <div class="logos">
+          <img src="assets/ui/espa_logo_without_apple_t.png" alt="ΕΣΠΑ 2014–2020">
+        </div>
+        <p class="prose" data-i18n="credits.fundingText"></p>
+        <h3 data-i18n="credits.assets"></h3>
+        <ul class="small">
+          <li>Sea gulls: “Gull at the coast 824AM 210303_0264” by klankbeeld (freesound.org/people/klankbeeld/sounds/623933) — CC BY 4.0, converted to MP3</li>
+          <li>Anchor chain: “Anchor Chain.wav” by Benboncan (freesound.org/people/Benboncan/sounds/61685) — CC BY 4.0, converted to mono MP3</li>
+          <li>Engine: AugustSandberg; sea: RobinDavidsen (freesound.org) — CC0</li>
+          <li>Water normal map from #NVJOB Water Shaders V2 — Copyright (c) 2016 #NVJOB Nicholas Veselov, MIT License</li>
+          <li>Surface textures: Poly Haven (polyhaven.com), 3dtextures.me — CC0</li>
+          <li>three.js, three-mesh-bvh, meshoptimizer — MIT License</li>
+          <li>Cormorant Garamond, EB Garamond, Inter — SIL Open Font License 1.1</li>
+        </ul>
+        <button class="link back" type="button" data-back><span aria-hidden="true">←</span> <span data-i18n="menu.back"></span></button>
+      </section>
+    </div>
+    <div class="brand-strip">
+      <span class="brand-note" data-i18n="brand.note"></span>
+      <span class="brand-logos">
+        <img src="assets/ui/swb_logo.png" alt="Save Wooden Boats">
+        <img src="assets/ui/readlab_logo_trim_t.png" alt="ReadLab – Research Innovation and Development Lab">
+        <img src="assets/ui/espa_logo_without_apple_t.png" alt="ΕΣΠΑ 2014–2020">
+      </span>
+    </div>
+  </div>
+
+  <!-- Modal dialog (hud.dialog) -->
+  <div id="dialog" class="overlay" hidden>
+    <div class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="dialog-title" aria-describedby="dialog-body">
+      <p class="eyebrow" data-role="eyebrow"></p>
+      <h2 id="dialog-title" class="dialog-title"></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p id="dialog-body" class="dialog-body"></p>
+      <div class="dialog-actions"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
