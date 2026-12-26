@@ -1,0 +1,987 @@
+{
+ "animators": [
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_2/SpiragioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PragatsaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KatartiSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KathreptisSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_3/KoupastiSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/MpastouniSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "InfoPoint_6/GastraSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_2/KalymaMhxanhsSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/MpampadesSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/DestresSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_3/MesaiaKouvousiaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "InfoPoint_1/KatastromaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PidalioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/LagouderaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/OrizontiaBratsoliaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PodostamaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level1",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KampanarioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/SotropiSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/MisokamariaSignForward/MisokamariaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/KalymmaMhxanhsSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/NomeisSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/MpratsoliaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/KamariaSignForward/KamariaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/KouvertaSignForward/KouvertaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level2",
+   "gameObject": "ELENI_P_FINAL/InfoSigns/SantaroliaSignForward/SantaroliaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PragatsaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_2/SpiragioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KatartiSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KathreptisSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_3/KoupastiSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/MpastouniSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "InfoPoint_6/GastraSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_2/KalymaMhxanhsSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/DestresSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/MpampadesSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_3/MesaiaKouvousiaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PidalioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "InfoPoint_1/KatastromaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/OrizontiaBratsoliaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/PodostamaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_5/LagouderaSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level3",
+   "gameObject": "ELENI_P_FINAL/InfoPoints/InfoPoint_4/KampanarioSign",
+   "controller": "Sign",
+   "controllerAsset": "sharedassets1.assets:42",
+   "applyRootMotion": false,
+   "cullingMode": 2,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level4",
+   "gameObject": "ELENI_P_FINAL/XR Origin/Camera Offset/LeftHand/Left Hand Model",
+   "controller": "Left Hand Animator",
+   "controllerAsset": "sharedassets4.assets:32",
+   "applyRootMotion": false,
+   "cullingMode": 1,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level4",
+   "gameObject": "ELENI_P_FINAL",
+   "controller": "ELENI_P_FINAL",
+   "controllerAsset": "sharedassets4.assets:34",
+   "applyRootMotion": false,
+   "cullingMode": 0,
+   "updateMode": 0,
+   "enabled": true
+  },
+  {
+   "scene": "level4",
+   "gameObject": "ELENI_P_FINAL/XR Origin/Camera Offset/RightHand/Right Hand Model",
+   "controller": "Right Hand Animator",
+   "controllerAsset": "sharedassets4.assets:33",
+   "applyRootMotion": false,
+   "cullingMode": 1,
+   "updateMode": 0,
+   "enabled": true
+  }
+ ],
+ "controllers": {
+  "Sign": {
+   "name": "Sign",
+   "parameters": [],
+   "layers": [
+    {
+     "name": "Base Layer",
+     "defaultWeight": 0.0,
+     "blendingMode": 0,
+     "defaultState": "DisplayInfo",
+     "states": [
+      {
+       "name": "DisplayInfo",
+       "fullPath": "Base Layer.DisplayInfo",
+       "motion": {
+        "clip": "DisplayInfo",
+        "duration": 1.0,
+        "cycleOffset": 0.0,
+        "mirror": false
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": [
+        {
+         "name": "DisplayInfo -> New State",
+         "from": "DisplayInfo",
+         "to": "New State",
+         "conditions": [],
+         "hasExitTime": true,
+         "exitTime": 0.884615421295166,
+         "duration": 0.25,
+         "fixedDuration": true,
+         "offset": 0.0,
+         "interruptionSource": 0,
+         "orderedInterruption": true,
+         "canTransitionToSelf": true
+        }
+       ]
+      },
+      {
+       "name": "New State",
+       "fullPath": "Base Layer.New State",
+       "motion": null,
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": true,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": []
+      }
+     ],
+     "anyStateTransitions": [],
+     "entryExitSelectors": [
+      {
+       "stateMachine": "Base Layer",
+       "kind": "entry",
+       "transitions": [
+        {
+         "to": "DisplayInfo",
+         "conditions": []
+        }
+       ]
+      },
+      {
+       "stateMachine": "Base Layer",
+       "kind": "exit",
+       "transitions": [
+        {
+         "to": "<Exit>",
+         "conditions": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": [
+    "DisplayInfo"
+   ],
+   "asset": "sharedassets1.assets:42"
+  },
+  "Left Hand Animator": {
+   "name": "Left Hand Animator",
+   "parameters": [
+    {
+     "name": "Grip",
+     "type": "Float",
+     "default": 0.0
+    },
+    {
+     "name": "Trigger",
+     "type": "Float",
+     "default": 0.0
+    }
+   ],
+   "layers": [
+    {
+     "name": "Base Layer",
+     "defaultWeight": 0.0,
+     "blendingMode": 0,
+     "defaultState": "Blend Tree",
+     "states": [
+      {
+       "name": "Blend Tree",
+       "fullPath": "Base Layer.Blend Tree",
+       "motion": {
+        "blendTree": "FreeformCartesian2D",
+        "parameter": "Grip",
+        "parameterY": "Trigger",
+        "children": [
+         {
+          "clip": "Take 001#sharedassets4.assets:21",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           0.0,
+           0.0
+          ]
+         },
+         {
+          "clip": "l_hand_pinch_anim",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           0.0,
+           1.0
+          ]
+         },
+         {
+          "clip": "l_hand_fist",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           1.0,
+           0.0
+          ]
+         },
+         {
+          "clip": "l_hand_fist",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           1.0,
+           1.0
+          ]
+         }
+        ]
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": []
+      }
+     ],
+     "anyStateTransitions": [],
+     "entryExitSelectors": [
+      {
+       "stateMachine": "Base Layer",
+       "kind": "entry",
+       "transitions": [
+        {
+         "to": "Blend Tree",
+         "conditions": []
+        }
+       ]
+      },
+      {
+       "stateMachine": "Base Layer",
+       "kind": "exit",
+       "transitions": [
+        {
+         "to": "<Exit>",
+         "conditions": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": [
+    "Take 001#sharedassets4.assets:21",
+    "l_hand_pinch_anim",
+    "l_hand_fist",
+    "l_hand_fist"
+   ],
+   "asset": "sharedassets4.assets:32"
+  },
+  "Right Hand Animator": {
+   "name": "Right Hand Animator",
+   "parameters": [
+    {
+     "name": "Grip",
+     "type": "Float",
+     "default": 0.0
+    },
+    {
+     "name": "Trigger",
+     "type": "Float",
+     "default": 0.0
+    }
+   ],
+   "layers": [
+    {
+     "name": "Base Layer",
+     "defaultWeight": 0.0,
+     "blendingMode": 0,
+     "defaultState": "Blend Tree",
+     "states": [
+      {
+       "name": "Blend Tree",
+       "fullPath": "Base Layer.Blend Tree",
+       "motion": {
+        "blendTree": "FreeformCartesian2D",
+        "parameter": "Grip",
+        "parameterY": "Trigger",
+        "children": [
+         {
+          "clip": "Take 001#sharedassets4.assets:24",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           0.0,
+           0.0
+          ]
+         },
+         {
+          "clip": "r_hand_pinch_anim",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           0.0,
+           1.0
+          ]
+         },
+         {
+          "clip": "r_hand_fist",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           1.0,
+           0.0
+          ]
+         },
+         {
+          "clip": "r_hand_fist",
+          "duration": 1.0,
+          "cycleOffset": 0.0,
+          "mirror": false,
+          "position": [
+           1.0,
+           1.0
+          ]
+         }
+        ]
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": []
+      }
+     ],
+     "anyStateTransitions": [],
+     "entryExitSelectors": [
+      {
+       "stateMachine": "Base Layer",
+       "kind": "entry",
+       "transitions": [
+        {
+         "to": "Blend Tree",
+         "conditions": []
+        }
+       ]
+      },
+      {
+       "stateMachine": "Base Layer",
+       "kind": "exit",
+       "transitions": [
+        {
+         "to": "<Exit>",
+         "conditions": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": [
+    "Take 001#sharedassets4.assets:24",
+    "r_hand_pinch_anim",
+    "r_hand_fist",
+    "r_hand_fist"
+   ],
+   "asset": "sharedassets4.assets:33"
+  },
+  "ELENI_P_FINAL": {
+   "name": "ELENI_P_FINAL",
+   "parameters": [
+    {
+     "name": "BackwardTrigger",
+     "type": "Trigger",
+     "default": false
+    },
+    {
+     "name": "ForwardTrigger_1",
+     "type": "Trigger",
+     "default": false
+    },
+    {
+     "name": "NekraTrigger",
+     "type": "Trigger",
+     "default": false
+    },
+    {
+     "name": "ForwardTrigger_2",
+     "type": "Trigger",
+     "default": false
+    }
+   ],
+   "layers": [
+    {
+     "name": "Base Layer",
+     "defaultWeight": 0.0,
+     "blendingMode": 0,
+     "defaultState": "Idle",
+     "states": [
+      {
+       "name": "Idle",
+       "fullPath": "Base Layer.Idle",
+       "motion": null,
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": true,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": [
+        {
+         "name": "Idle -> Animation_1",
+         "from": "Idle",
+         "to": "Animation_1",
+         "conditions": [
+          {
+           "parameter": "BackwardTrigger",
+           "mode": "If",
+           "threshold": 0.0
+          }
+         ],
+         "hasExitTime": true,
+         "exitTime": 0.75,
+         "duration": 0.25,
+         "fixedDuration": true,
+         "offset": 0.0,
+         "interruptionSource": 0,
+         "orderedInterruption": true,
+         "canTransitionToSelf": true
+        }
+       ]
+      },
+      {
+       "name": "Animation_2",
+       "fullPath": "Base Layer.Animation_2",
+       "motion": {
+        "clip": "Animation_2",
+        "duration": 1.0,
+        "cycleOffset": 0.0,
+        "mirror": false
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": [
+        {
+         "name": "Animation_2 -> Animation_3",
+         "from": "Animation_2",
+         "to": "Animation_3",
+         "conditions": [
+          {
+           "parameter": "NekraTrigger",
+           "mode": "If",
+           "threshold": 0.0
+          }
+         ],
+         "hasExitTime": true,
+         "exitTime": 0.9972209930419922,
+         "duration": 0.0,
+         "fixedDuration": true,
+         "offset": 0.0,
+         "interruptionSource": 0,
+         "orderedInterruption": true,
+         "canTransitionToSelf": true
+        }
+       ]
+      },
+      {
+       "name": "Animation_3",
+       "fullPath": "Base Layer.Animation_3",
+       "motion": {
+        "clip": "Animation_3",
+        "duration": 1.0,
+        "cycleOffset": 0.0,
+        "mirror": false
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": [
+        {
+         "name": "Animation_3 -> Animation_4",
+         "from": "Animation_3",
+         "to": "Animation_4",
+         "conditions": [
+          {
+           "parameter": "ForwardTrigger_2",
+           "mode": "If",
+           "threshold": 0.0
+          }
+         ],
+         "hasExitTime": true,
+         "exitTime": 0.9833518266677856,
+         "duration": 0.25,
+         "fixedDuration": true,
+         "offset": 0.0,
+         "interruptionSource": 0,
+         "orderedInterruption": true,
+         "canTransitionToSelf": true
+        }
+       ]
+      },
+      {
+       "name": "Animation_4",
+       "fullPath": "Base Layer.Animation_4",
+       "motion": {
+        "clip": "Animation_4",
+        "duration": 1.0,
+        "cycleOffset": 0.0,
+        "mirror": false
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": []
+      },
+      {
+       "name": "Animation_1",
+       "fullPath": "Base Layer.Animation_1",
+       "motion": {
+        "clip": "Animation_1",
+        "duration": 1.0,
+        "cycleOffset": 0.0,
+        "mirror": false
+       },
+       "speed": 1.0,
+       "speedParameter": null,
+       "loop": false,
+       "writeDefaults": true,
+       "tag": "",
+       "transitions": [
+        {
+         "name": "Animation_1 -> Animation_2",
+         "from": "Animation_1",
+         "to": "Animation_2",
+         "conditions": [
+          {
+           "parameter": "ForwardTrigger_1",
+           "mode": "If",
+           "threshold": 0.0
+          }
+         ],
+         "hasExitTime": true,
+         "exitTime": 0.9750000238418579,
+         "duration": 0.25,
+         "fixedDuration": true,
+         "offset": 0.0,
+         "interruptionSource": 0,
+         "orderedInterruption": true,
+         "canTransitionToSelf": true
+        }
+       ]
+      }
+     ],
+     "anyStateTransitions": [],
+     "entryExitSelectors": [
+      {
+       "stateMachine": "Base Layer",
+       "kind": "entry",
+       "transitions": [
+        {
+         "to": "Idle",
+         "conditions": []
+        }
+       ]
+      },
+      {
+       "stateMachine": "Base Layer",
+       "kind": "exit",
+       "transitions": [
+        {
+         "to": "<Exit>",
+         "conditions": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": [
+    "Animation_1",
+    "Animation_2",
+    "Animation_3",
+    "Animation_4"
+   ],
+   "asset": "sharedassets4.assets:34"
+  }
+ }
+}
